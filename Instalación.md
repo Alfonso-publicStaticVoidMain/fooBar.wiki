@@ -2,7 +2,8 @@
 
 1. Generar el build de producción:
 ```bash
-flutter build windows --release```
+flutter build windows --release
+```
 
 2. Verificar el resultado en:
 
@@ -33,7 +34,8 @@ recursos necesarios.
 
 2. Generar el build de distribución:
 ```bash
-flutter build ipa --release```
+flutter build ipa --release
+```
 
 Alternativamente, usar Product -> Archive desde Xcode.
 
@@ -49,7 +51,8 @@ o Enterprise Program.
 
 1. Generar el build de producción:
 ```bash
-flutter build linux --release```
+flutter build linux --release
+```
 
 Verificar el resultado en: `build/linux/x64/release/bundle/`
 
