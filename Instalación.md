@@ -5,9 +5,7 @@
 flutter build windows --release
 ```
 
-2. Verificar el resultado en: build/windows/runner/Release/
-
-Comprobar que el .exe funciona y que la carpeta contiene todas las DLLs y
+2. Verificar el resultado en: `build/windows/runner/Release/`. Comprobar que el .exe funciona y que la carpeta contiene todas las DLLs y
 recursos necesarios.
 
 3. Elegir método de distribución:
@@ -36,7 +34,7 @@ flutter build ipa --release
 
 Alternativamente, usar Product -> Archive desde Xcode.
 
-3. Subir la build: Subir el .ipa generado a App Store Connect (Xcode o Transporter).
+3. Subir la build: Subir el `.ipa` generado a App Store Connect (Xcode o Transporter).
 4. Distribución:
 * TestFlight: habilitar el build y asignarlo a testers.
 * App Store: asociar el build a la versión y enviarlo a revisión.
