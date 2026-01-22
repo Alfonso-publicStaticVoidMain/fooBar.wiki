@@ -2,3 +2,4 @@
 * [Contacto](https://github.com/Alfonso-publicStaticVoidMain/fooBar/wiki/Contacto)
 * [App](https://github.com/Alfonso-publicStaticVoidMain/fooBar/wiki/App)
 * [FAQ](https://github.com/Alfonso-publicStaticVoidMain/fooBar/wiki/FAQ)
+* [Instalación](https://github.com/Alfonso-publicStaticVoidMain/fooBar/wiki/Instalaci%C3%B3n)
