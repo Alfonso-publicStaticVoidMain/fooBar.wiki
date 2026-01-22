@@ -5,11 +5,8 @@
 flutter build windows --release
 ```
 
-2. Verificar el resultado en:
+2. Verificar el resultado en: build/windows/runner/Release/
 
-```bash
-build/windows/runner/Release/
-```
 Comprobar que el .exe funciona y que la carpeta contiene todas las DLLs y
 recursos necesarios.
 
